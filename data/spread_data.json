@@ -1,86 +1,86 @@
 {
-  "timestamp": "2026-12-21T22:57:49.825962+00:00",
+  "timestamp": "2026-12-22T03:46:44.139099+00:00",
   "symbols": {
     "BTCUSDT": {
       "prices": {
-        "Binance": 45148.87,
-        "MEXC": 45149.64,
-        "OKX": 45142.8,
-        "KuCoin": 45148.8,
-        "Gate": 45149.9
+        "Binance": 45707.14,
+        "MEXC": 45718.95,
+        "OKX": 45701.2,
+        "KuCoin": 45698.2,
+        "Gate": 45708.3
       },
-      "absolute_diff": 7.1,
-      "spread_percent": 0.00015728,
+      "absolute_diff": 20.75,
+      "spread_percent": 0.00045407,
       "best_buy": {
-        "exchange": "OKX",
-        "price": 45142.8
+        "exchange": "KuCoin",
+        "price": 45698.2
       },
       "best_sell": {
-        "exchange": "Gate",
-        "price": 45149.9
+        "exchange": "MEXC",
+        "price": 45718.95
       },
-      "binance_price": 45148.87,
+      "binance_price": 45707.14,
       "bybit_price": null
     },
     "ETHUSDT": {
       "prices": {
-        "Binance": 1486.37,
-        "MEXC": 1486.32,
-        "OKX": 1486.39,
-        "KuCoin": 1486.18,
-        "Gate": 1486.31
+        "Binance": 1505.58,
+        "MEXC": 1506.16,
+        "OKX": 1505.51,
+        "KuCoin": 1505.47,
+        "Gate": 1505.8
       },
-      "absolute_diff": 0.21,
-      "spread_percent": 0.0001413,
+      "absolute_diff": 0.69,
+      "spread_percent": 0.00045833,
       "best_buy": {
         "exchange": "KuCoin",
-        "price": 1486.18
+        "price": 1505.47
       },
       "best_sell": {
-        "exchange": "OKX",
-        "price": 1486.39
+        "exchange": "MEXC",
+        "price": 1506.16
       },
-      "binance_price": 1486.37,
+      "binance_price": 1505.58,
       "bybit_price": null
     },
     "SOLUSDT": {
       "prices": {
-        "Binance": 58.06,
-        "MEXC": 58.07,
-        "OKX": 58.06,
-        "KuCoin": 58.07,
-        "Gate": 58.06
+        "Binance": 58.0,
+        "MEXC": 58.05,
+        "OKX": 58.0,
+        "KuCoin": 58.04,
+        "Gate": 58.04
       },
-      "absolute_diff": 0.01,
-      "spread_percent": 0.00017224,
+      "absolute_diff": 0.05,
+      "spread_percent": 0.00086207,
       "best_buy": {
         "exchange": "Binance",
-        "price": 58.06
+        "price": 58.0
       },
       "best_sell": {
         "exchange": "MEXC",
-        "price": 58.07
+        "price": 58.05
       },
-      "binance_price": 58.06,
+      "binance_price": 58.0,
       "bybit_price": null
     },
     "XRPUSDT": {
       "prices": {
         "Binance": 0.7556,
-        "MEXC": 0.7557,
+        "MEXC": 0.7558,
         "OKX": 0.7557,
-        "KuCoin": 0.757,
-        "Gate": 0.7556
+        "KuCoin": 0.75802,
+        "Gate": 0.7558
       },
       "absolute_diff": 0.0,
-      "spread_percent": 0.00185283,
+      "spread_percent": 0.00320275,
       "best_buy": {
         "exchange": "Binance",
         "price": 0.7556
       },
       "best_sell": {
         "exchange": "KuCoin",
-        "price": 0.757
+        "price": 0.75802
       },
       "binance_price": 0.7556,
       "bybit_price": null
@@ -104,206 +104,206 @@
     },
     "DOGEUSDT": {
       "prices": {
-        "Binance": 0.04784,
-        "MEXC": 0.04782,
-        "OKX": 0.04781,
-        "KuCoin": 0.0478,
-        "Gate": 0.04782
+        "Binance": 0.04806,
+        "MEXC": 0.04805,
+        "OKX": 0.04804,
+        "KuCoin": 0.04804,
+        "Gate": 0.04805
       },
       "absolute_diff": 0.0,
-      "spread_percent": 0.00083682,
+      "spread_percent": 0.00041632,
       "best_buy": {
-        "exchange": "KuCoin",
-        "price": 0.0478
+        "exchange": "OKX",
+        "price": 0.04804
       },
       "best_sell": {
         "exchange": "Binance",
-        "price": 0.04784
+        "price": 0.04806
       },
-      "binance_price": 0.04784,
+      "binance_price": 0.04806,
       "bybit_price": null
     },
     "ADAUSDT": {
       "prices": {
         "Binance": 0.1263,
-        "MEXC": 0.1263,
-        "OKX": 0.1263,
-        "KuCoin": 0.1262,
-        "Gate": 0.12625
+        "MEXC": 0.1264,
+        "OKX": 0.1264,
+        "KuCoin": 0.1265,
+        "Gate": 0.12636
       },
       "absolute_diff": 0.0,
-      "spread_percent": 0.00079239,
+      "spread_percent": 0.00158353,
       "best_buy": {
-        "exchange": "KuCoin",
-        "price": 0.1262
-      },
-      "best_sell": {
         "exchange": "Binance",
         "price": 0.1263
+      },
+      "best_sell": {
+        "exchange": "KuCoin",
+        "price": 0.1265
       },
       "binance_price": 0.1263,
       "bybit_price": null
     },
     "BNBUSDT": {
       "prices": {
-        "Binance": 441.9,
-        "MEXC": 441.83,
-        "OKX": 441.8,
-        "KuCoin": 441.816,
-        "Gate": 441.9
+        "Binance": 446.1,
+        "MEXC": 446.11,
+        "OKX": 446.25,
+        "KuCoin": 446.142,
+        "Gate": 446.0
       },
-      "absolute_diff": 0.1,
-      "spread_percent": 0.00022635,
+      "absolute_diff": 0.25,
+      "spread_percent": 0.00056054,
       "best_buy": {
-        "exchange": "OKX",
-        "price": 441.8
+        "exchange": "Gate",
+        "price": 446.0
       },
       "best_sell": {
-        "exchange": "Binance",
-        "price": 441.9
+        "exchange": "OKX",
+        "price": 446.25
       },
-      "binance_price": 441.9,
+      "binance_price": 446.1,
       "bybit_price": null
     },
     "TRXUSDT": {
       "prices": {
         "Binance": 0.2781,
-        "MEXC": 0.2781,
-        "OKX": 0.27801,
-        "KuCoin": 0.2777,
-        "Gate": 0.278
+        "MEXC": 0.2782,
+        "OKX": 0.27816,
+        "KuCoin": 0.2779,
+        "Gate": 0.2781
       },
       "absolute_diff": 0.0,
-      "spread_percent": 0.0014404,
+      "spread_percent": 0.00107953,
       "best_buy": {
         "exchange": "KuCoin",
-        "price": 0.2777
+        "price": 0.2779
       },
       "best_sell": {
-        "exchange": "Binance",
-        "price": 0.2781
+        "exchange": "MEXC",
+        "price": 0.2782
       },
       "binance_price": 0.2781,
       "bybit_price": null
     },
     "DOTUSDT": {
       "prices": {
-        "Binance": 0.554,
-        "MEXC": 0.5535,
-        "OKX": 0.5534,
-        "KuCoin": 0.5534,
-        "Gate": 0.5537
+        "Binance": 0.55,
+        "MEXC": 0.5507,
+        "OKX": 0.5498,
+        "KuCoin": 0.5493,
+        "Gate": 0.5497
       },
       "absolute_diff": 0.0,
-      "spread_percent": 0.00108421,
+      "spread_percent": 0.0025487,
       "best_buy": {
-        "exchange": "OKX",
-        "price": 0.5534
+        "exchange": "KuCoin",
+        "price": 0.5493
       },
       "best_sell": {
-        "exchange": "Binance",
-        "price": 0.554
+        "exchange": "MEXC",
+        "price": 0.5507
       },
-      "binance_price": 0.554,
+      "binance_price": 0.55,
       "bybit_price": null
     },
     "LINKUSDT": {
       "prices": {
-        "Binance": 7.698,
-        "MEXC": 7.698,
-        "OKX": 7.697,
-        "KuCoin": 7.6976,
-        "Gate": 7.702
+        "Binance": 7.723,
+        "MEXC": 7.724,
+        "OKX": 7.722,
+        "KuCoin": 7.7156,
+        "Gate": 7.724
       },
-      "absolute_diff": 0.0,
-      "spread_percent": 0.0006496,
+      "absolute_diff": 0.01,
+      "spread_percent": 0.0010887,
       "best_buy": {
-        "exchange": "OKX",
-        "price": 7.697
+        "exchange": "KuCoin",
+        "price": 7.7156
       },
       "best_sell": {
-        "exchange": "Gate",
-        "price": 7.702
+        "exchange": "MEXC",
+        "price": 7.724
       },
-      "binance_price": 7.698,
+      "binance_price": 7.723,
       "bybit_price": null
     },
     "LTCUSDT": {
       "prices": {
-        "Binance": 41.64,
-        "MEXC": 41.64,
-        "OKX": 41.65,
-        "KuCoin": 41.41,
-        "Gate": 41.66
+        "Binance": 41.82,
+        "MEXC": 41.82,
+        "OKX": 41.83,
+        "KuCoin": 41.74,
+        "Gate": 41.82
       },
-      "absolute_diff": 0.25,
-      "spread_percent": 0.00603719,
+      "absolute_diff": 0.09,
+      "spread_percent": 0.00215621,
       "best_buy": {
         "exchange": "KuCoin",
-        "price": 41.41
+        "price": 41.74
       },
       "best_sell": {
-        "exchange": "Gate",
-        "price": 41.66
+        "exchange": "OKX",
+        "price": 41.83
       },
-      "binance_price": 41.64,
+      "binance_price": 41.82,
       "bybit_price": null
     },
     "AVAXUSDT": {
       "prices": {
-        "Binance": 5.751,
-        "MEXC": 5.751,
-        "OKX": 5.753,
-        "KuCoin": 5.748,
-        "Gate": 5.75
+        "Binance": 5.755,
+        "MEXC": 5.755,
+        "OKX": 5.759,
+        "KuCoin": 5.753,
+        "Gate": 5.752
       },
-      "absolute_diff": 0.0,
-      "spread_percent": 0.00086987,
+      "absolute_diff": 0.01,
+      "spread_percent": 0.00121697,
       "best_buy": {
-        "exchange": "KuCoin",
-        "price": 5.748
+        "exchange": "Gate",
+        "price": 5.752
       },
       "best_sell": {
         "exchange": "OKX",
-        "price": 5.753
+        "price": 5.759
       },
-      "binance_price": 5.751,
+      "binance_price": 5.755,
       "bybit_price": null
     },
     "POLUSDT": {
       "prices": {
-        "Binance": 0.05646,
-        "MEXC": 0.05647,
-        "OKX": 0.0565,
-        "KuCoin": 0.0563,
-        "Gate": 0.05657
+        "Binance": 0.0563,
+        "MEXC": 0.05631,
+        "OKX": 0.0563,
+        "KuCoin": 0.0562,
+        "Gate": 0.05629
       },
       "absolute_diff": 0.0,
-      "spread_percent": 0.00479574,
+      "spread_percent": 0.0019573,
       "best_buy": {
         "exchange": "KuCoin",
-        "price": 0.0563
+        "price": 0.0562
       },
       "best_sell": {
-        "exchange": "Gate",
-        "price": 0.05657
+        "exchange": "MEXC",
+        "price": 0.05631
       },
-      "binance_price": 0.05646,
+      "binance_price": 0.0563,
       "bybit_price": null
     },
     "SHIBUSDT": {
       "prices": {
         "Binance": 3.14e-06,
-        "MEXC": 3.135e-06,
-        "OKX": 3.136e-06,
-        "KuCoin": 3.134e-06,
+        "MEXC": 3.136e-06,
+        "OKX": 3.14e-06,
+        "KuCoin": 3.129e-06,
         "Gate": 3.137e-06
       },
       "absolute_diff": 0.0,
-      "spread_percent": 0.00191449,
+      "spread_percent": 0.0035155,
       "best_buy": {
         "exchange": "KuCoin",
-        "price": 3.134e-06
+        "price": 3.129e-06
       },
       "best_sell": {
         "exchange": "Binance",
@@ -314,107 +314,107 @@
     },
     "UNIUSDT": {
       "prices": {
-        "Binance": 4.312,
-        "MEXC": 4.313,
-        "OKX": 4.313,
-        "KuCoin": 4.3148,
-        "Gate": 4.313
+        "Binance": 4.347,
+        "MEXC": 4.352,
+        "OKX": 4.349,
+        "KuCoin": 4.3548,
+        "Gate": 4.348
       },
-      "absolute_diff": 0.0,
-      "spread_percent": 0.00064935,
+      "absolute_diff": 0.01,
+      "spread_percent": 0.00179434,
       "best_buy": {
         "exchange": "Binance",
-        "price": 4.312
+        "price": 4.347
       },
       "best_sell": {
         "exchange": "KuCoin",
-        "price": 4.3148
+        "price": 4.3548
       },
-      "binance_price": 4.312,
+      "binance_price": 4.347,
       "bybit_price": null
     },
     "XLMUSDT": {
       "prices": {
-        "Binance": 0.1111,
-        "MEXC": 0.1114,
-        "OKX": 0.11112,
-        "KuCoin": 0.1111,
-        "Gate": 0.11112
+        "Binance": 0.1119,
+        "MEXC": 0.1118,
+        "OKX": 0.11188,
+        "KuCoin": 0.1119,
+        "Gate": 0.11187
       },
       "absolute_diff": 0.0,
-      "spread_percent": 0.00270027,
+      "spread_percent": 0.00089445,
       "best_buy": {
-        "exchange": "Binance",
-        "price": 0.1111
+        "exchange": "MEXC",
+        "price": 0.1118
       },
       "best_sell": {
-        "exchange": "MEXC",
-        "price": 0.1114
+        "exchange": "Binance",
+        "price": 0.1119
       },
-      "binance_price": 0.1111,
+      "binance_price": 0.1119,
       "bybit_price": null
     },
     "NEARUSDT": {
       "prices": {
-        "Binance": 2.182,
-        "MEXC": 2.1797,
-        "OKX": 2.183,
-        "KuCoin": 2.1804,
-        "Gate": 2.183
+        "Binance": 2.151,
+        "MEXC": 2.1514,
+        "OKX": 2.153,
+        "KuCoin": 2.1524,
+        "Gate": 2.153
       },
       "absolute_diff": 0.0,
-      "spread_percent": 0.00151397,
+      "spread_percent": 0.0009298,
       "best_buy": {
-        "exchange": "MEXC",
-        "price": 2.1797
+        "exchange": "Binance",
+        "price": 2.151
       },
       "best_sell": {
         "exchange": "OKX",
-        "price": 2.183
+        "price": 2.153
       },
-      "binance_price": 2.182,
+      "binance_price": 2.151,
       "bybit_price": null
     },
     "ATOMUSDT": {
       "prices": {
-        "Binance": 0.902,
-        "MEXC": 0.901,
-        "OKX": 0.902,
-        "KuCoin": 0.9026,
-        "Gate": 0.9035
+        "Binance": 0.905,
+        "MEXC": 0.906,
+        "OKX": 0.905,
+        "KuCoin": 0.9093,
+        "Gate": 0.9063
       },
       "absolute_diff": 0.0,
-      "spread_percent": 0.00277469,
+      "spread_percent": 0.00475138,
       "best_buy": {
-        "exchange": "MEXC",
-        "price": 0.901
+        "exchange": "Binance",
+        "price": 0.905
       },
       "best_sell": {
-        "exchange": "Gate",
-        "price": 0.9035
+        "exchange": "KuCoin",
+        "price": 0.9093
       },
-      "binance_price": 0.902,
+      "binance_price": 0.905,
       "bybit_price": null
     },
     "APTUSDT": {
       "prices": {
-        "Binance": 0.3473,
-        "MEXC": 0.3475,
-        "OKX": 0.3473,
-        "KuCoin": 0.3478,
-        "Gate": 0.3478
+        "Binance": 0.3444,
+        "MEXC": 0.3444,
+        "OKX": 0.3447,
+        "KuCoin": 0.345,
+        "Gate": 0.3446
       },
       "absolute_diff": 0.0,
-      "spread_percent": 0.00143968,
+      "spread_percent": 0.00174216,
       "best_buy": {
         "exchange": "Binance",
-        "price": 0.3473
+        "price": 0.3444
       },
       "best_sell": {
         "exchange": "KuCoin",
-        "price": 0.3478
+        "price": 0.345
       },
-      "binance_price": 0.3473,
+      "binance_price": 0.3444,
       "bybit_price": null
     }
   },
