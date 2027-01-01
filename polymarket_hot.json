@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T04:12:33.653236Z",
+  "timestamp": "2027-01-01T04:31:09.045176Z",
   "source": "gamma-api.polymarket.com",
   "markets": [
     {
@@ -9,9 +9,33 @@
       "url": "https://polymarket.com/event/xi-jinping-out-before-2027",
       "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/xi-jinping-out-in-2025-EjF4SM20eaa3.jpg",
       "endDate": "2027-01-01T04:59:00Z",
-      "volume24hr": 634665.088,
-      "volume": 20334450.911946,
-      "liquidity": 369805.069578002,
+      "volume24hr": 753190.797,
+      "volume": 21087800.868946,
+      "liquidity": 216092.762016002,
+      "yes": 0.001,
+      "no": 0.999,
+      "oneDayPriceChange": -0.0005,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.001
+        },
+        {
+          "name": "No",
+          "price": 0.999
+        }
+      ]
+    },
+    {
+      "id": "560317",
+      "slug": "putin-out-before-2027-346",
+      "question": "Putin out as President of Russia by December 31, 2026?",
+      "url": "https://polymarket.com/event/putin-out-before-2027/putin-out-before-2027-346",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/putin-out-as-president-of-russia-in-2025-nWuurkC8qfbi.jpg",
+      "endDate": "2027-01-01T04:59:00Z",
+      "volume24hr": 675505.456,
+      "volume": 32090628.718158,
+      "liquidity": 151024.337411,
       "yes": 0.0015,
       "no": 0.9985,
       "oneDayPriceChange": null,
@@ -33,36 +57,12 @@
       "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-chris-murphy-win-the-2028-democratic-presidential-nomination",
       "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-chris-murphy-d-3669a28516.jpg",
       "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 227683.428,
-      "volume": 18168923.151998,
-      "liquidity": 1289744.411897,
-      "yes": 0.0005,
-      "no": 0.9995,
-      "oneDayPriceChange": null,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.0005
-        },
-        {
-          "name": "No",
-          "price": 0.9995
-        }
-      ]
-    },
-    {
-      "id": "560317",
-      "slug": "putin-out-before-2027-346",
-      "question": "Putin out as President of Russia by December 31, 2026?",
-      "url": "https://polymarket.com/event/putin-out-before-2027/putin-out-before-2027-346",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/putin-out-as-president-of-russia-in-2025-nWuurkC8qfbi.jpg",
-      "endDate": "2027-01-01T04:59:00Z",
-      "volume24hr": 161278.614,
-      "volume": 31415123.262158,
-      "liquidity": 262752.641727194,
+      "volume24hr": 139439.476,
+      "volume": 18308362.627998,
+      "liquidity": 1292178.943567,
       "yes": 0.0015,
       "no": 0.9985,
-      "oneDayPriceChange": null,
+      "oneDayPriceChange": 0.001,
       "outcomes": [
         {
           "name": "Yes",
@@ -75,186 +75,18 @@
       ]
     },
     {
-      "id": "561239",
-      "slug": "will-kamala-harris-win-the-2028-us-presidential-election",
-      "question": "Will Kamala Harris win the 2028 US Presidential Election?",
-      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-kamala-harris-win-the-2028-us-presidential-election",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-kamala-harris-win-the-2028-us-presidential-election-9XuXzOE7K1B1.png",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 92059.812525,
-      "volume": 10502986.773217,
-      "liquidity": 272687.755574004,
-      "yes": 0.0335,
-      "no": 0.9665,
-      "oneDayPriceChange": -0.0005,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.0335
-        },
-        {
-          "name": "No",
-          "price": 0.9665
-        }
-      ]
-    },
-    {
-      "id": "561232",
-      "slug": "will-pete-buttigieg-win-the-2028-us-presidential-election",
-      "question": "Will Pete Buttigieg win the 2028 US Presidential Election?",
-      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-pete-buttigieg-win-the-2028-us-presidential-election",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-pete-buttigieg-win-the-2028-us-presidential-election-jPrwim0rDJDu.png",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 90155.713366,
-      "volume": 9297181.727579,
-      "liquidity": 437282.209693201,
-      "yes": 0.0635,
-      "no": 0.9365,
-      "oneDayPriceChange": 0.018,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.0635
-        },
-        {
-          "name": "No",
-          "price": 0.9365
-        }
-      ]
-    },
-    {
-      "id": "559661",
-      "slug": "will-jon-ossoff-win-the-2028-democratic-presidential-nomination-885",
-      "question": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
-      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-jon-ossoff-win-the-2028-democratic-presidential-nomination-885",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-jon-ossoff-d-5760fb4092.jpg",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 38577.263115,
-      "volume": 16241619.303436,
-      "liquidity": 594325.201744343,
-      "yes": 0.2665,
-      "no": 0.7335,
-      "oneDayPriceChange": 0.021,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.2665
-        },
-        {
-          "name": "No",
-          "price": 0.7335
-        }
-      ]
-    },
-    {
-      "id": "559654",
-      "slug": "will-pete-buttigieg-win-the-2028-democratic-presidential-nomination-687",
-      "question": "Will Pete Buttigieg win the 2028 Democratic presidential nomination?",
-      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-pete-buttigieg-win-the-2028-democratic-presidential-nomination-687",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-pete-buttigieg-d-f9ef096218.jpg",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 35356.94976,
-      "volume": 13553796.663921,
-      "liquidity": 488611.35995121,
-      "yes": 0.0875,
-      "no": 0.9125,
-      "oneDayPriceChange": 0.012,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.0875
-        },
-        {
-          "name": "No",
-          "price": 0.9125
-        }
-      ]
-    },
-    {
-      "id": "559652",
-      "slug": "will-gavin-newsom-win-the-2028-democratic-presidential-nomination-568",
-      "question": "Will Gavin Newsom win the 2028 Democratic presidential nomination?",
-      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-gavin-newsom-win-the-2028-democratic-presidential-nomination-568",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-gavin-newsom-d-84c5fe8c63.jpg",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 32363.19017,
-      "volume": 29866502.065207,
-      "liquidity": 528499.21029767,
-      "yes": 0.096,
-      "no": 0.904,
-      "oneDayPriceChange": -0.0225,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.096
-        },
-        {
-          "name": "No",
-          "price": 0.904
-        }
-      ]
-    },
-    {
-      "id": "559653",
-      "slug": "will-alexandria-ocasio-cortez-win-the-2028-democratic-presidential-nomination-653",
-      "question": "Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination?",
-      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-alexandria-ocasio-cortez-win-the-2028-democratic-presidential-nomination-653",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-alexandria-ocasio-cortez-d-fb86338cb2.jpg",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 29046.67,
-      "volume": 17733627.70531,
-      "liquidity": 404864.17539,
-      "yes": 0.006,
-      "no": 0.994,
-      "oneDayPriceChange": -0.001,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.006
-        },
-        {
-          "name": "No",
-          "price": 0.994
-        }
-      ]
-    },
-    {
-      "id": "561234",
-      "slug": "will-marco-rubio-win-the-2028-us-presidential-election",
-      "question": "Will Marco Rubio win the 2028 US Presidential Election?",
-      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-marco-rubio-win-the-2028-us-presidential-election",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-marco-rubio-win-the-2028-us-presidential-election-snF_pVUw4Ymx.png",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 24821.133577,
-      "volume": 14654058.11086,
-      "liquidity": 471599.301388098,
-      "yes": 0.0955,
-      "no": 0.9045,
-      "oneDayPriceChange": -0.001,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.0955
-        },
-        {
-          "name": "No",
-          "price": 0.9045
-        }
-      ]
-    },
-    {
       "id": "559656",
       "slug": "will-wes-moore-win-the-2028-democratic-presidential-nomination-714",
       "question": "Will Wes Moore win the 2028 Democratic presidential nomination?",
       "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-wes-moore-win-the-2028-democratic-presidential-nomination-714",
       "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-wes-moore-d-3dad4e5375.jpg",
       "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 15341.405322,
-      "volume": 19147039.705207,
-      "liquidity": 246188.342974033,
+      "volume24hr": 86332.851971,
+      "volume": 19233372.557178,
+      "liquidity": 201744.4851,
       "yes": 0.023,
       "no": 0.977,
-      "oneDayPriceChange": -0.0015,
+      "oneDayPriceChange": null,
       "outcomes": [
         {
           "name": "Yes",
@@ -267,18 +99,18 @@
       ]
     },
     {
-      "id": "559684",
-      "slug": "will-chelsea-clinton-win-the-2028-democratic-presidential-nomination",
-      "question": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
-      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-chelsea-clinton-win-the-2028-democratic-presidential-nomination",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-chelsea-clinton-d-39a4fd2dd7.jpg",
+      "id": "559703",
+      "slug": "will-chris-van-hollen-win-the-2028-democratic-presidential-nomination",
+      "question": "Will Chris Van Hollen win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-chris-van-hollen-win-the-2028-democratic-presidential-nomination",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-chris-van-hollen-d-a1cb715764.jpg",
       "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 13670.617873,
-      "volume": 51317158.330999,
-      "liquidity": 273191.837778083,
+      "volume24hr": 73563.0,
+      "volume": 4094410.565366,
+      "liquidity": 385384.001937004,
       "yes": 0.008,
       "no": 0.992,
-      "oneDayPriceChange": 0.001,
+      "oneDayPriceChange": null,
       "outcomes": [
         {
           "name": "Yes",
@@ -291,15 +123,111 @@
       ]
     },
     {
+      "id": "559699",
+      "slug": "will-elissa-slotkin-win-the-2028-democratic-presidential-nomination",
+      "question": "Will Elissa Slotkin win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-elissa-slotkin-win-the-2028-democratic-presidential-nomination",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-elissa-slotkin-d-4dcf4ea893.jpg",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 43299.318763,
+      "volume": 3877814.411231,
+      "liquidity": 301913.493743036,
+      "yes": 0.0165,
+      "no": 0.9835,
+      "oneDayPriceChange": -0.001,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0165
+        },
+        {
+          "name": "No",
+          "price": 0.9835
+        }
+      ]
+    },
+    {
+      "id": "561229",
+      "slug": "will-jd-vance-win-the-2028-us-presidential-election",
+      "question": "Will JD Vance win the 2028 US Presidential Election?",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-jd-vance-win-the-2028-us-presidential-election",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jd-vance-win-the-2028-us-presidential-election-P-zEgXjCWbdY.png",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 30145.19,
+      "volume": 20486692.551716,
+      "liquidity": 922647.001423982,
+      "yes": 0.0855,
+      "no": 0.9145,
+      "oneDayPriceChange": 0.0025,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0855
+        },
+        {
+          "name": "No",
+          "price": 0.9145
+        }
+      ]
+    },
+    {
+      "id": "559652",
+      "slug": "will-gavin-newsom-win-the-2028-democratic-presidential-nomination-568",
+      "question": "Will Gavin Newsom win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-gavin-newsom-win-the-2028-democratic-presidential-nomination-568",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-gavin-newsom-d-84c5fe8c63.jpg",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 20003.614389,
+      "volume": 29886505.679596,
+      "liquidity": 633580.790965032,
+      "yes": 0.119,
+      "no": 0.881,
+      "oneDayPriceChange": 0.023,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.119
+        },
+        {
+          "name": "No",
+          "price": 0.881
+        }
+      ]
+    },
+    {
+      "id": "561234",
+      "slug": "will-marco-rubio-win-the-2028-us-presidential-election",
+      "question": "Will Marco Rubio win the 2028 US Presidential Election?",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-marco-rubio-win-the-2028-us-presidential-election",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-marco-rubio-win-the-2028-us-presidential-election-snF_pVUw4Ymx.png",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 13172.905676,
+      "volume": 14667231.016536,
+      "liquidity": 473313.555408458,
+      "yes": 0.0985,
+      "no": 0.9015,
+      "oneDayPriceChange": 0.003,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0985
+        },
+        {
+          "name": "No",
+          "price": 0.9015
+        }
+      ]
+    },
+    {
       "id": "561245",
       "slug": "will-nikki-haley-win-the-2028-us-presidential-election",
       "question": "Will Nikki Haley win the 2028 US Presidential Election?",
       "url": "https://polymarket.com/event/presidential-election-winner-2028/will-nikki-haley-win-the-2028-us-presidential-election",
       "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-nikki-haley-win-the-2028-us-presidential-election-pUzXkWs8--Wo.png",
       "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 8877.724992,
-      "volume": 32715150.36639,
-      "liquidity": 310156.877284023,
+      "volume24hr": 10348.170662,
+      "volume": 32725498.537052,
+      "liquidity": 317073.536212037,
       "yes": 0.0035,
       "no": 0.9965,
       "oneDayPriceChange": null,
@@ -315,146 +243,26 @@
       ]
     },
     {
-      "id": "561229",
-      "slug": "will-jd-vance-win-the-2028-us-presidential-election",
-      "question": "Will JD Vance win the 2028 US Presidential Election?",
-      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-jd-vance-win-the-2028-us-presidential-election",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jd-vance-win-the-2028-us-presidential-election-P-zEgXjCWbdY.png",
+      "id": "559654",
+      "slug": "will-pete-buttigieg-win-the-2028-democratic-presidential-nomination-687",
+      "question": "Will Pete Buttigieg win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-pete-buttigieg-win-the-2028-democratic-presidential-nomination-687",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-pete-buttigieg-d-f9ef096218.jpg",
       "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 8014.858786,
-      "volume": 20456547.361716,
-      "liquidity": 927639.673243982,
-      "yes": 0.082,
-      "no": 0.918,
-      "oneDayPriceChange": -0.003,
+      "volume24hr": 10143.700144,
+      "volume": 13563940.364065,
+      "liquidity": 517344.419030026,
+      "yes": 0.0885,
+      "no": 0.9115,
+      "oneDayPriceChange": 0.001,
       "outcomes": [
         {
           "name": "Yes",
-          "price": 0.082
+          "price": 0.0885
         },
         {
           "name": "No",
-          "price": 0.918
-        }
-      ]
-    },
-    {
-      "id": "561236",
-      "slug": "will-gretchen-whitmer-win-the-2028-us-presidential-election",
-      "question": "Will Gretchen Whitmer win the 2028 US Presidential Election?",
-      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-gretchen-whitmer-win-the-2028-us-presidential-election",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-gretchen-whitmer-win-the-2028-us-presidential-election-l1zZ4pOvvoCN.png",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 7365.292334,
-      "volume": 16092319.431317,
-      "liquidity": 265724.797723004,
-      "yes": 0.0025,
-      "no": 0.9975,
-      "oneDayPriceChange": null,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.0025
-        },
-        {
-          "name": "No",
-          "price": 0.9975
-        }
-      ]
-    },
-    {
-      "id": "561233",
-      "slug": "will-josh-shapiro-win-the-2028-us-presidential-election",
-      "question": "Will Josh Shapiro win the 2028 US Presidential Election?",
-      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-josh-shapiro-win-the-2028-us-presidential-election",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-josh-shapiro-win-the-2028-us-presidential-election-h3nL-gpVkam1.png",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 6823.263492,
-      "volume": 8561585.162922,
-      "liquidity": 514565.896402028,
-      "yes": 0.029,
-      "no": 0.971,
-      "oneDayPriceChange": -0.0015,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.029
-        },
-        {
-          "name": "No",
-          "price": 0.971
-        }
-      ]
-    },
-    {
-      "id": "561242",
-      "slug": "will-tulsi-gabbard-win-the-2028-us-presidential-election",
-      "question": "Will Tulsi Gabbard win the 2028 US Presidential Election?",
-      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-tulsi-gabbard-win-the-2028-us-presidential-election",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-tulsi-gabbard-win-the-2028-us-presidential-election-0cQT8aWX-zIp.png",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 6271.537,
-      "volume": 36516702.467649,
-      "liquidity": 1007916.857916,
-      "yes": 0.0015,
-      "no": 0.9985,
-      "oneDayPriceChange": null,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.0015
-        },
-        {
-          "name": "No",
-          "price": 0.9985
-        }
-      ]
-    },
-    {
-      "id": "561231",
-      "slug": "will-alexandria-ocasio-cortez-win-the-2028-us-presidential-election",
-      "question": "Will Alexandria Ocasio-Cortez win the 2028 US Presidential Election?",
-      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-alexandria-ocasio-cortez-win-the-2028-us-presidential-election",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-alexandria-ocasio-cortez-win-the-2028-us-presidential-election-eX2nG09sPJUu.png",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 5988.43,
-      "volume": 15529151.666776,
-      "liquidity": 474020.090863,
-      "yes": 0.0045,
-      "no": 0.9955,
-      "oneDayPriceChange": null,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.0045
-        },
-        {
-          "name": "No",
-          "price": 0.9955
-        }
-      ]
-    },
-    {
-      "id": "561230",
-      "slug": "will-gavin-newsom-win-the-2028-us-presidential-election",
-      "question": "Will Gavin Newsom win the 2028 US Presidential Election?",
-      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-gavin-newsom-win-the-2028-us-presidential-election",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-gavin-newsom-win-the-2028-us-presidential-election-x9lPL7_gXn--.png",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 4816.11,
-      "volume": 19835854.001138,
-      "liquidity": 426443.957691088,
-      "yes": 0.0645,
-      "no": 0.9355,
-      "oneDayPriceChange": -0.008,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.0645
-        },
-        {
-          "name": "No",
-          "price": 0.9355
+          "price": 0.9115
         }
       ]
     },
@@ -465,228 +273,12 @@
       "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-kamala-harris-win-the-2028-democratic-presidential-nomination-641",
       "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-kamala-harris-d-3a6933ae85.jpg",
       "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 4716.779294,
-      "volume": 15921306.013696,
-      "liquidity": 314947.869493169,
-      "yes": 0.0545,
-      "no": 0.9455,
-      "oneDayPriceChange": -0.002,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.0545
-        },
-        {
-          "name": "No",
-          "price": 0.9455
-        }
-      ]
-    },
-    {
-      "id": "559695",
-      "slug": "will-james-talarico-win-the-2028-democratic-presidential-nomination",
-      "question": "Will James Talarico win the 2028 Democratic presidential nomination?",
-      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-james-talarico-win-the-2028-democratic-presidential-nomination",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-james-talarico-d-1db11e8e9c.jpg",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 4333.333334,
-      "volume": 12227881.023307,
-      "liquidity": 730196.389121024,
-      "yes": 0.0085,
-      "no": 0.9915,
-      "oneDayPriceChange": null,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.0085
-        },
-        {
-          "name": "No",
-          "price": 0.9915
-        }
-      ]
-    },
-    {
-      "id": "559694",
-      "slug": "will-ro-khanna-win-the-2028-democratic-presidential-nomination",
-      "question": "Will Ro Khanna win the 2028 Democratic presidential nomination?",
-      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-ro-khanna-win-the-2028-democratic-presidential-nomination",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-ro-khanna-d-ab09cb7c49.jpg",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 4045.300981,
-      "volume": 12568553.416971,
-      "liquidity": 475763.830584101,
-      "yes": 0.0235,
-      "no": 0.9765,
-      "oneDayPriceChange": 0.001,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.0235
-        },
-        {
-          "name": "No",
-          "price": 0.9765
-        }
-      ]
-    },
-    {
-      "id": "561237",
-      "slug": "will-andy-beshear-win-the-2028-us-presidential-election",
-      "question": "Will Andy Beshear win the 2028 US Presidential Election?",
-      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-andy-beshear-win-the-2028-us-presidential-election",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-andy-beshear-win-the-2028-us-presidential-election-gHwMpj0k-Xon.png",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 3667.605343,
-      "volume": 19726592.815488,
-      "liquidity": 428766.198947081,
-      "yes": 0.018,
-      "no": 0.982,
-      "oneDayPriceChange": 0.0005,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.018
-        },
-        {
-          "name": "No",
-          "price": 0.982
-        }
-      ]
-    },
-    {
-      "id": "559699",
-      "slug": "will-elissa-slotkin-win-the-2028-democratic-presidential-nomination",
-      "question": "Will Elissa Slotkin win the 2028 Democratic presidential nomination?",
-      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-elissa-slotkin-win-the-2028-democratic-presidential-nomination",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-elissa-slotkin-d-4dcf4ea893.jpg",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 2999.759712,
-      "volume": 3834515.092468,
-      "liquidity": 256404.52108702,
-      "yes": 0.0175,
-      "no": 0.9825,
-      "oneDayPriceChange": -0.001,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.0175
-        },
-        {
-          "name": "No",
-          "price": 0.9825
-        }
-      ]
-    },
-    {
-      "id": "561244",
-      "slug": "will-donald-trump-jr-win-the-2028-us-presidential-election",
-      "question": "Will Donald Trump Jr. win the 2028 US Presidential Election?",
-      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-donald-trump-jr-win-the-2028-us-presidential-election",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-donald-trump-jr-win-the-2028-us-presidential-election-DyQTRbm48dfH.png",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 2097.9295,
-      "volume": 14401985.351531,
-      "liquidity": 397999.729327002,
-      "yes": 0.0025,
-      "no": 0.9975,
-      "oneDayPriceChange": null,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.0025
-        },
-        {
-          "name": "No",
-          "price": 0.9975
-        }
-      ]
-    },
-    {
-      "id": "559660",
-      "slug": "will-andy-beshear-win-the-2028-democratic-presidential-nomination-832",
-      "question": "Will Andy Beshear win the 2028 Democratic presidential nomination?",
-      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-andy-beshear-win-the-2028-democratic-presidential-nomination-832",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-andy-beshear-d-2e7939e18d.jpg",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 1975.49,
-      "volume": 14010174.155682,
-      "liquidity": 532302.458042162,
-      "yes": 0.037,
-      "no": 0.963,
-      "oneDayPriceChange": 0.0015,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.037
-        },
-        {
-          "name": "No",
-          "price": 0.963
-        }
-      ]
-    },
-    {
-      "id": "559670",
-      "slug": "will-gina-raimondo-win-the-2028-democratic-presidential-nomination-676",
-      "question": "Will Gina Raimondo win the 2028 Democratic presidential nomination?",
-      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-gina-raimondo-win-the-2028-democratic-presidential-nomination-676",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-gina-raimondo-d-b49bb23bdd.jpg",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 1817.3715,
-      "volume": 36301171.860548,
-      "liquidity": 1339642.741824,
-      "yes": 0.0025,
-      "no": 0.9975,
-      "oneDayPriceChange": null,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.0025
-        },
-        {
-          "name": "No",
-          "price": 0.9975
-        }
-      ]
-    },
-    {
-      "id": "559704",
-      "slug": "will-mitch-landrieu-win-the-2028-democratic-presidential-nomination",
-      "question": "Will Mitch Landrieu win the 2028 Democratic presidential nomination?",
-      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-mitch-landrieu-win-the-2028-democratic-presidential-nomination",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-mitch-landrieu-d-d2cc375de9.jpg",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 1157.0,
-      "volume": 1817855.528,
-      "liquidity": 2078787.76554,
-      "yes": 0.0015,
-      "no": 0.9985,
-      "oneDayPriceChange": null,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.0015
-        },
-        {
-          "name": "No",
-          "price": 0.9985
-        }
-      ]
-    },
-    {
-      "id": "559655",
-      "slug": "will-josh-shapiro-win-the-2028-democratic-presidential-nomination-977",
-      "question": "Will Josh Shapiro win the 2028 Democratic presidential nomination?",
-      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-josh-shapiro-win-the-2028-democratic-presidential-nomination-977",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-josh-shapiro-d-aeb91acd75.jpg",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 1144.129091,
-      "volume": 12089135.689546,
-      "liquidity": 327862.736379005,
+      "volume24hr": 8070.614972,
+      "volume": 15929376.628668,
+      "liquidity": 311596.587853169,
       "yes": 0.051,
       "no": 0.949,
-      "oneDayPriceChange": 0.0015,
+      "oneDayPriceChange": -0.0035,
       "outcomes": [
         {
           "name": "Yes",
@@ -699,39 +291,15 @@
       ]
     },
     {
-      "id": "561243",
-      "slug": "will-donald-trump-win-the-2028-us-presidential-election",
-      "question": "Will Donald Trump win the 2028 US Presidential Election?",
-      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-donald-trump-win-the-2028-us-presidential-election",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-donald-trump-win-the-2028-us-presidential-election-4gVusUQRi_GG.png",
+      "id": "559670",
+      "slug": "will-gina-raimondo-win-the-2028-democratic-presidential-nomination-676",
+      "question": "Will Gina Raimondo win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-gina-raimondo-win-the-2028-democratic-presidential-nomination-676",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-gina-raimondo-d-b49bb23bdd.jpg",
       "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 1099.99,
-      "volume": 11451506.031903,
-      "liquidity": 696033.186648049,
-      "yes": 0.0095,
-      "no": 0.9905,
-      "oneDayPriceChange": null,
-      "outcomes": [
-        {
-          "name": "Yes",
-          "price": 0.0095
-        },
-        {
-          "name": "No",
-          "price": 0.9905
-        }
-      ]
-    },
-    {
-      "id": "559659",
-      "slug": "will-gretchen-whitmer-win-the-2028-democratic-presidential-nomination-676",
-      "question": "Will Gretchen Whitmer win the 2028 Democratic presidential nomination?",
-      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-gretchen-whitmer-win-the-2028-democratic-presidential-nomination-676",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-gretchen-whitmer-d-8035f21c34.jpg",
-      "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 1079.0605,
-      "volume": 12485023.835706,
-      "liquidity": 255718.570471999,
+      "volume24hr": 6959.2445,
+      "volume": 36308131.105048,
+      "liquidity": 1339512.082935,
       "yes": 0.0025,
       "no": 0.9975,
       "oneDayPriceChange": null,
@@ -747,50 +315,50 @@
       ]
     },
     {
-      "id": "559701",
-      "slug": "will-josh-stein-win-the-2028-democratic-presidential-nomination",
-      "question": "Will Josh Stein win the 2028 Democratic presidential nomination?",
-      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-josh-stein-win-the-2028-democratic-presidential-nomination",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-josh-stein-d-225e07b6ce.jpg",
+      "id": "559668",
+      "slug": "will-mark-kelly-win-the-2028-democratic-presidential-nomination-479",
+      "question": "Will Mark Kelly win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-mark-kelly-win-the-2028-democratic-presidential-nomination-479",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-mark-kelly-d-8782f9cab0.jpg",
       "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 1000.0,
-      "volume": 3097315.215992,
-      "liquidity": 2232311.24431,
-      "yes": 0.0015,
-      "no": 0.9985,
-      "oneDayPriceChange": null,
+      "volume24hr": 6786.291716,
+      "volume": 18654984.36501,
+      "liquidity": 297180.633408103,
+      "yes": 0.0255,
+      "no": 0.9745,
+      "oneDayPriceChange": -0.002,
       "outcomes": [
         {
           "name": "Yes",
-          "price": 0.0015
+          "price": 0.0255
         },
         {
           "name": "No",
-          "price": 0.9985
+          "price": 0.9745
         }
       ]
     },
     {
-      "id": "559703",
-      "slug": "will-chris-van-hollen-win-the-2028-democratic-presidential-nomination",
-      "question": "Will Chris Van Hollen win the 2028 Democratic presidential nomination?",
-      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-chris-van-hollen-win-the-2028-democratic-presidential-nomination",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-chris-van-hollen-d-a1cb715764.jpg",
+      "id": "561239",
+      "slug": "will-kamala-harris-win-the-2028-us-presidential-election",
+      "question": "Will Kamala Harris win the 2028 US Presidential Election?",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-kamala-harris-win-the-2028-us-presidential-election",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-kamala-harris-win-the-2028-us-presidential-election-9XuXzOE7K1B1.png",
       "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 811.12,
-      "volume": 4020847.565366,
-      "liquidity": 391284.649197004,
-      "yes": 0.008,
-      "no": 0.992,
+      "volume24hr": 6741.672706,
+      "volume": 10509728.445923,
+      "liquidity": 264604.701988008,
+      "yes": 0.0335,
+      "no": 0.9665,
       "oneDayPriceChange": null,
       "outcomes": [
         {
           "name": "Yes",
-          "price": 0.008
+          "price": 0.0335
         },
         {
           "name": "No",
-          "price": 0.992
+          "price": 0.9665
         }
       ]
     },
@@ -801,9 +369,9 @@
       "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-raphael-warnock-win-the-2028-democratic-presidential-nomination-914",
       "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-raphael-warnock-d-ce758d9328.jpg",
       "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 538.044384,
-      "volume": 35359516.647658,
-      "liquidity": 303014.585215081,
+      "volume24hr": 5702.136523,
+      "volume": 35365218.784181,
+      "liquidity": 304733.392966464,
       "yes": 0.0365,
       "no": 0.9635,
       "oneDayPriceChange": null,
@@ -819,39 +387,255 @@
       ]
     },
     {
-      "id": "559665",
-      "slug": "will-corey-booker-win-the-2028-democratic-presidential-nomination-125",
-      "question": "Will Cory Booker win the 2028 Democratic presidential nomination?",
-      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-corey-booker-win-the-2028-democratic-presidential-nomination-125",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-cory-booker-d-f6b7deea35.jpg",
+      "id": "559661",
+      "slug": "will-jon-ossoff-win-the-2028-democratic-presidential-nomination-885",
+      "question": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-jon-ossoff-win-the-2028-democratic-presidential-nomination-885",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-jon-ossoff-d-5760fb4092.jpg",
       "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 491.38975,
-      "volume": 27283975.934313,
-      "liquidity": 222048.088472064,
-      "yes": 0.0085,
-      "no": 0.9915,
-      "oneDayPriceChange": -0.0005,
+      "volume24hr": 5694.878292,
+      "volume": 16247345.101728,
+      "liquidity": 582311.629555958,
+      "yes": 0.2685,
+      "no": 0.7315,
+      "oneDayPriceChange": 0.002,
       "outcomes": [
         {
           "name": "Yes",
-          "price": 0.0085
+          "price": 0.2685
         },
         {
           "name": "No",
-          "price": 0.9915
+          "price": 0.7315
         }
       ]
     },
     {
-      "id": "559682",
-      "slug": "will-person-a-win-the-2028-democratic-presidential-nomination",
-      "question": "Will Hunter Biden win the 2028 Democratic presidential nomination?",
-      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-person-a-win-the-2028-democratic-presidential-nomination",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-hunter-biden-d-8e1a152153.jpg",
+      "id": "561230",
+      "slug": "will-gavin-newsom-win-the-2028-us-presidential-election",
+      "question": "Will Gavin Newsom win the 2028 US Presidential Election?",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-gavin-newsom-win-the-2028-us-presidential-election",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-gavin-newsom-win-the-2028-us-presidential-election-x9lPL7_gXn--.png",
       "endDate": "2028-11-08T04:59:00Z",
-      "volume24hr": 489.531,
-      "volume": 45508697.23644,
-      "liquidity": 535139.353247,
+      "volume24hr": 5220.2819,
+      "volume": 19841074.283038,
+      "liquidity": 461992.106701024,
+      "yes": 0.067,
+      "no": 0.933,
+      "oneDayPriceChange": 0.0025,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.067
+        },
+        {
+          "name": "No",
+          "price": 0.933
+        }
+      ]
+    },
+    {
+      "id": "561232",
+      "slug": "will-pete-buttigieg-win-the-2028-us-presidential-election",
+      "question": "Will Pete Buttigieg win the 2028 US Presidential Election?",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-pete-buttigieg-win-the-2028-us-presidential-election",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-pete-buttigieg-win-the-2028-us-presidential-election-jPrwim0rDJDu.png",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 4107.911219,
+      "volume": 9301289.638798,
+      "liquidity": 441195.385404287,
+      "yes": 0.0605,
+      "no": 0.9395,
+      "oneDayPriceChange": -0.003,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0605
+        },
+        {
+          "name": "No",
+          "price": 0.9395
+        }
+      ]
+    },
+    {
+      "id": "561231",
+      "slug": "will-alexandria-ocasio-cortez-win-the-2028-us-presidential-election",
+      "question": "Will Alexandria Ocasio-Cortez win the 2028 US Presidential Election?",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-alexandria-ocasio-cortez-win-the-2028-us-presidential-election",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-alexandria-ocasio-cortez-win-the-2028-us-presidential-election-eX2nG09sPJUu.png",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 3718.2675,
+      "volume": 15532869.934276,
+      "liquidity": 437998.895493,
+      "yes": 0.0045,
+      "no": 0.9955,
+      "oneDayPriceChange": null,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0045
+        },
+        {
+          "name": "No",
+          "price": 0.9955
+        }
+      ]
+    },
+    {
+      "id": "559655",
+      "slug": "will-josh-shapiro-win-the-2028-democratic-presidential-nomination-977",
+      "question": "Will Josh Shapiro win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-josh-shapiro-win-the-2028-democratic-presidential-nomination-977",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-josh-shapiro-d-aeb91acd75.jpg",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 3704.28,
+      "volume": 12092839.969546,
+      "liquidity": 314505.833299005,
+      "yes": 0.0515,
+      "no": 0.9485,
+      "oneDayPriceChange": 0.0005,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0515
+        },
+        {
+          "name": "No",
+          "price": 0.9485
+        }
+      ]
+    },
+    {
+      "id": "561241",
+      "slug": "will-jb-pritzker-win-the-2028-us-presidential-election",
+      "question": "Will JB Pritzker win the 2028 US Presidential Election?",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-jb-pritzker-win-the-2028-us-presidential-election",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jb-pritzker-win-the-2028-us-presidential-election-iASug1bJ5kub.png",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 3697.877435,
+      "volume": 13807351.753807,
+      "liquidity": 492396.633430006,
+      "yes": 0.0225,
+      "no": 0.9775,
+      "oneDayPriceChange": -0.004,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0225
+        },
+        {
+          "name": "No",
+          "price": 0.9775
+        }
+      ]
+    },
+    {
+      "id": "559653",
+      "slug": "will-alexandria-ocasio-cortez-win-the-2028-democratic-presidential-nomination-653",
+      "question": "Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-alexandria-ocasio-cortez-win-the-2028-democratic-presidential-nomination-653",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-alexandria-ocasio-cortez-d-fb86338cb2.jpg",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 3493.8,
+      "volume": 17737121.50531,
+      "liquidity": 407159.16271,
+      "yes": 0.0065,
+      "no": 0.9935,
+      "oneDayPriceChange": 0.0005,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0065
+        },
+        {
+          "name": "No",
+          "price": 0.9935
+        }
+      ]
+    },
+    {
+      "id": "561236",
+      "slug": "will-gretchen-whitmer-win-the-2028-us-presidential-election",
+      "question": "Will Gretchen Whitmer win the 2028 US Presidential Election?",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-gretchen-whitmer-win-the-2028-us-presidential-election",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-gretchen-whitmer-win-the-2028-us-presidential-election-l1zZ4pOvvoCN.png",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 3436.1485,
+      "volume": 16095775.229317,
+      "liquidity": 263066.317467004,
+      "yes": 0.0025,
+      "no": 0.9975,
+      "oneDayPriceChange": null,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0025
+        },
+        {
+          "name": "No",
+          "price": 0.9975
+        }
+      ]
+    },
+    {
+      "id": "559706",
+      "slug": "will-abdul-el-sayed-win-the-2028-democratic-presidential-nomination",
+      "question": "Will Abdul El-Sayed win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-abdul-el-sayed-win-the-2028-democratic-presidential-nomination",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-abdul-el-sayed-d-abc1c9f6d8.jpg",
+      "endDate": "2028-11-07T00:00:00Z",
+      "volume24hr": 2461.053805,
+      "volume": 3576212.230308,
+      "liquidity": 181369.467630057,
+      "yes": 0.047,
+      "no": 0.953,
+      "oneDayPriceChange": null,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.047
+        },
+        {
+          "name": "No",
+          "price": 0.953
+        }
+      ]
+    },
+    {
+      "id": "561233",
+      "slug": "will-josh-shapiro-win-the-2028-us-presidential-election",
+      "question": "Will Josh Shapiro win the 2028 US Presidential Election?",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-josh-shapiro-win-the-2028-us-presidential-election",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-josh-shapiro-win-the-2028-us-presidential-election-h3nL-gpVkam1.png",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 2275.87,
+      "volume": 8563861.032922,
+      "liquidity": 513088.216684,
+      "yes": 0.0275,
+      "no": 0.9725,
+      "oneDayPriceChange": -0.0015,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0275
+        },
+        {
+          "name": "No",
+          "price": 0.9725
+        }
+      ]
+    },
+    {
+      "id": "559677",
+      "slug": "will-hillary-clinton-win-the-2028-democratic-presidential-nomination",
+      "question": "Will Hillary Clinton win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-hillary-clinton-win-the-2028-democratic-presidential-nomination",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-hillary-clinton-d-434b3970b7.jpg",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 2018.704,
+      "volume": 44619950.101063,
+      "liquidity": 2951619.357259,
       "yes": 0.0015,
       "no": 0.9985,
       "oneDayPriceChange": null,
@@ -863,6 +647,222 @@
         {
           "name": "No",
           "price": 0.9985
+        }
+      ]
+    },
+    {
+      "id": "559672",
+      "slug": "will-roy-cooper-win-the-2028-democratic-presidential-nomination-286",
+      "question": "Will Roy Cooper win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-roy-cooper-win-the-2028-democratic-presidential-nomination-286",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-roy-cooper-d-f276942ae4.jpg",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 1499.157,
+      "volume": 33041522.996563,
+      "liquidity": 1095320.766334,
+      "yes": 0.0015,
+      "no": 0.9985,
+      "oneDayPriceChange": null,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0015
+        },
+        {
+          "name": "No",
+          "price": 0.9985
+        }
+      ]
+    },
+    {
+      "id": "561242",
+      "slug": "will-tulsi-gabbard-win-the-2028-us-presidential-election",
+      "question": "Will Tulsi Gabbard win the 2028 US Presidential Election?",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-tulsi-gabbard-win-the-2028-us-presidential-election",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-tulsi-gabbard-win-the-2028-us-presidential-election-0cQT8aWX-zIp.png",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 1431.921,
+      "volume": 36518134.388649,
+      "liquidity": 1007542.968875,
+      "yes": 0.0015,
+      "no": 0.9985,
+      "oneDayPriceChange": null,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0015
+        },
+        {
+          "name": "No",
+          "price": 0.9985
+        }
+      ]
+    },
+    {
+      "id": "559698",
+      "slug": "will-hakeem-jeffries-win-the-2028-democratic-presidential-nomination",
+      "question": "Will Hakeem Jeffries win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-hakeem-jeffries-win-the-2028-democratic-presidential-nomination",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-hakeem-jeffries-d-e36a2bbb18.jpg",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 1000.0,
+      "volume": 3322729.748166,
+      "liquidity": 898059.98168,
+      "yes": 0.0005,
+      "no": 0.9995,
+      "oneDayPriceChange": null,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0005
+        },
+        {
+          "name": "No",
+          "price": 0.9995
+        }
+      ]
+    },
+    {
+      "id": "559694",
+      "slug": "will-ro-khanna-win-the-2028-democratic-presidential-nomination",
+      "question": "Will Ro Khanna win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-ro-khanna-win-the-2028-democratic-presidential-nomination",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-ro-khanna-d-ab09cb7c49.jpg",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 937.375272,
+      "volume": 12569490.792243,
+      "liquidity": 486066.094994101,
+      "yes": 0.024,
+      "no": 0.976,
+      "oneDayPriceChange": 0.0005,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.024
+        },
+        {
+          "name": "No",
+          "price": 0.976
+        }
+      ]
+    },
+    {
+      "id": "559665",
+      "slug": "will-corey-booker-win-the-2028-democratic-presidential-nomination-125",
+      "question": "Will Cory Booker win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-corey-booker-win-the-2028-democratic-presidential-nomination-125",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-cory-booker-d-f6b7deea35.jpg",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 722.864616,
+      "volume": 27284698.798929,
+      "liquidity": 212134.86614008,
+      "yes": 0.01,
+      "no": 0.99,
+      "oneDayPriceChange": 0.0015,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.01
+        },
+        {
+          "name": "No",
+          "price": 0.99
+        }
+      ]
+    },
+    {
+      "id": "561237",
+      "slug": "will-andy-beshear-win-the-2028-us-presidential-election",
+      "question": "Will Andy Beshear win the 2028 US Presidential Election?",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-andy-beshear-win-the-2028-us-presidential-election",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-andy-beshear-win-the-2028-us-presidential-election-gHwMpj0k-Xon.png",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 661.77,
+      "volume": 19727254.585488,
+      "liquidity": 424971.225117081,
+      "yes": 0.0185,
+      "no": 0.9815,
+      "oneDayPriceChange": 0.0005,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0185
+        },
+        {
+          "name": "No",
+          "price": 0.9815
+        }
+      ]
+    },
+    {
+      "id": "559659",
+      "slug": "will-gretchen-whitmer-win-the-2028-democratic-presidential-nomination-676",
+      "question": "Will Gretchen Whitmer win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-gretchen-whitmer-win-the-2028-democratic-presidential-nomination-676",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-gretchen-whitmer-d-8035f21c34.jpg",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 593.1175,
+      "volume": 12485616.953206,
+      "liquidity": 247921.433516999,
+      "yes": 0.0025,
+      "no": 0.9975,
+      "oneDayPriceChange": null,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0025
+        },
+        {
+          "name": "No",
+          "price": 0.9975
+        }
+      ]
+    },
+    {
+      "id": "559679",
+      "slug": "will-bernie-sanders-win-the-2028-democratic-presidential-nomination-879",
+      "question": "Will Bernie Sanders win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-bernie-sanders-win-the-2028-democratic-presidential-nomination-879",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26-bernie-sanders-d-11b374aadd.jpg",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 434.3665,
+      "volume": 53293438.980247,
+      "liquidity": 206971.068756005,
+      "yes": 0.0045,
+      "no": 0.9955,
+      "oneDayPriceChange": null,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0045
+        },
+        {
+          "name": "No",
+          "price": 0.9955
+        }
+      ]
+    },
+    {
+      "id": "561243",
+      "slug": "will-donald-trump-win-the-2028-us-presidential-election",
+      "question": "Will Donald Trump win the 2028 US Presidential Election?",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028/will-donald-trump-win-the-2028-us-presidential-election",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-donald-trump-win-the-2028-us-presidential-election-4gVusUQRi_GG.png",
+      "endDate": "2028-11-08T04:59:00Z",
+      "volume24hr": 355.514546,
+      "volume": 11451861.546449,
+      "liquidity": 690907.998493044,
+      "yes": 0.0095,
+      "no": 0.9905,
+      "oneDayPriceChange": null,
+      "outcomes": [
+        {
+          "name": "Yes",
+          "price": 0.0095
+        },
+        {
+          "name": "No",
+          "price": 0.9905
         }
       ]
     }
